@@ -3,7 +3,7 @@
 
 package:
   name: r-runjags
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0eb4c686b815a4a7b23fd0b21811abbdb0188d6b5d1502280d5c04632f4d3851
 
 build:
-  number: 1
+  number: 2
   ## NB: no win builds for jags (https://github.com/conda-forge/jags-feedstock)
   skip: true  # [win]
   rpaths:
@@ -33,7 +33,7 @@ requirements:
     - {{ posix }}autoconf
     - {{ posix }}automake          # [not win]
     - {{ posix }}automake-wrapper  # [win]
-    - pkg-config
+    - pkgconf
     - {{ posix }}make
     - {{ posix }}coreutils         # [win]
     - {{ posix }}zip               # [win]
